@@ -1,27 +1,33 @@
-# ターゲットスペック見直し (2026-11-23)
+# ターゲットスペック見直し (2026-11-29)
 
-- エンジン前提: llama.cpp (--n-cpu-moe / --moe-cache-mib / --moe-cache-cpu-share / --ple) + Strata (Qwen MoE expert-streaming)
-- 変更サマリ: RAM/VRAMの主要要件(12-16GB VRAM、32-64GB RAM)は維持しつつ、llama.cpp v0.7.0〜1.0のMoE GPUキャッシュ(--moe-cache-mib/--moe-cache-cpu-share)やSSDからのn-gramテーブル読み込み(--ple)をengine_basisとプロファイル説明に反映しました。また、all-in-vramの対象にQwen3.8 27Bを追加し、Strataの推奨GPUに合わせてRX 6800 16GBをgpu_priorityに追記するとともに、sourcesを最新の検索結果URLへ更新しました。
+- エンジン前提: llama.cpp (--n-cpu-moe / --moe-cache-mib / --ple) + Strata (Qwen MoE expert-streaming + SSD lookup table)
+- 変更サマリ: llama.cpp v0.7.0のGPUエキスパートキャッシュ(--moe-cache-mib)と--ple対応をengine_basisに反映し、reviewed_atを2026-11-29へ更新した。また2026年11月時点のVRAM要件ガイドに基づき、all-in-vramの推奨VRAMを20GBから24GB(27B-35B Q4全展開基準)へ引き上げ、16GB時のターゲットモデル表記を14B-20B級中心に調整した。さらにStrataの対応GPU要件に合わせてsearch_targetのAMD候補をRX 7700 XT 12GBへ見直した。
 
+## 拡張前提: 16GB→増設
+- 16GB搭載機を安価に確保し、空きスロットに後日RAM増設して標準プロファイルへ到達する路線(増設前提・電源/スロット確認要)。12GB VRAMでも--n-cpu-moe等で35B級MoEを運用可能
+- VRAM: 最小12GB / 推奨12GB・RAM: 最小16GB・CPU: 6コア以上・NVMe SSD 512GB以上(増設可・70-90GB超モデル格納用空き容量要確保)
+- 想定モデル: 35B級MoE (Q4/部分オフロード) → RAM増設後にQwen3.8-Flash-Next級(125B MoE)
 ## 標準: MoEストリーミング運用
-- Qwen3.8-Flash-Next級(125B MoE)をStrataやllama.cppのGPUキャッシュ(--moe-cache-mib)とSSDテーブル参照(--ple)で動かす構成。エキスパートをRAMに置き、ホットな層を12-16GB VRAMにキャッシュする
+- Qwen3.8系125B級MoEをStrataやllama.cpp(--n-cpu-moe/--moe-cache-mib)で動かす構成。頻繁に使うエキスパートやキャッシュを12-16GB VRAMに置き、残りを64GB RAMとNVMe SSD(n-gram/lookup table)で捌く
 - VRAM: 最小12GB / 推奨16GB・RAM: 最小64GB・CPU: 8コア以上・NVMe SSD 1TB以上
-- 想定モデル: Qwen3.8-Flash-Next級 (125B MoE / Q4・低bit), 35B級MoE
+- 想定モデル: Qwen3.8-Flash-Next級 (125B MoE IQ3_XXS-IQ3_S), 35B級MoE
 ## 高速: フルGPU展開
-- 27B〜35B級モデルをVRAMに全展開し高token/sで運用する構成
-- VRAM: 最小16GB / 推奨20GB・RAM: 最小32GB・CPU: 6コア以上・NVMe SSD 1TB以上
-- 想定モデル: 35B級MoE (Q4), Qwen3.8 27B (Q4_K_M), 14B級dense
+- 14B-20B級(16GB VRAM)から27B-35B級MoE Q4(24GB VRAM)までをVRAMに全展開し高token/sで運用する構成。16GB構成では--moe-cache-mib併用で35B級も高速化可能
+- VRAM: 最小16GB / 推奨24GB・RAM: 最小32GB・CPU: 6コア以上・NVMe SSD 1TB以上
+- 想定モデル: 14B-20B級dense/MoE (16GB VRAM), 27B-35B級MoE Q4 (24GB VRAM推奨)
 
 ## 検索ターゲット
-- GPU優先: RTX 3060 12GB / RTX 4060 Ti 16GB / RX 7600 XT 16GB / RX 6800 16GB (≥12GB, 推奨16GB)
-- RAM階層: 32/64GB・価格上限: ¥110,000
+- GPU優先: RTX 3060 12GB / RTX 4060 Ti 16GB / RX 7700 XT 12GB (≥12GB, 推奨16GB)
+- RAM階層: 16/32/64GB・価格上限: ¥110,000
 
 ## 根拠
-- [How Much VRAM for Local LLMs? Table by Model (2026)](https://llmconfigurator.com/en/guides/vram-requirements-guide) (2026-11-19)
-- [Qwen3.8 Flash Next VRAM Requirements to Run Locally](https://vramglass.com/model/qwen/qwen3-8-flash-next?market=amazon_jp) (2026-11-22)
-- [Qwen3.8-Flash-Next: How to Run Locally (Unsloth)](https://unsloth.ai/docs/models/qwen3.8-next) (2026-11-17)
-- [How to Run Qwen3.8 Flash Next Locally](https://atomic.chat/blog/guides/how-to-run-qwen-3-8-flash-next-locally) (2026-11-22)
-- [Strata Local AI: Run Qwen3.8-Flash-Next on a Gaming PC](https://aitokenprice.com/guides/strata-local-ai) (2026-11-18)
-- [Strata: Run Qwen3.8-Flash-Next on your own PC](https://openfree.tools/strata) (2026-11-15)
-- [llama.cpp v0.7.0 Released with MoE GPU Cache and New Models](https://localmodelwatch.tsuchitsuchi.com/en/2026/11/17/llamacpp-v0-7-0-released/) (2026-11-22)
-- [llama.cpp b12191 release notes](https://whatsnew.fyi/product/llama-cpp/releases/b12191) (2026-11-22)
+- [How Much VRAM Do You Need for Local LLMs? 2026 Guide](https://www.llamabuilds.ai/guides/how-much-vram-do-you-need) (2026-10-26)
+- [LLMHardware.io: Local LLM VRAM Calculator & GPU Buying Guide](https://llmhardware.io/) (2026-11-29)
+- [Qwen3.8 Flash Next VRAM Requirements to Run Locally](https://vramglass.com/model/qwen/qwen3-8-flash-next) (2026-11-29)
+- [Qwen3.8-Flash-Next: How to Run Locally](https://unsloth.ai/docs/models/qwen3.8-next) (2026-11-23)
+- [Strata LLM Engine: Requirements, Setup and vs vLLM](https://vdf.ai/blog/strata-local-llm/) (2026-11-23)
+- [Strata LLM: Setup and Benchmarks vs llama.cpp and Ollama](https://atomic.chat/blog/guides/strata-llm-inference-engine) (2026-11-29)
+- [GitHub - ggilman/strata: Strata ai inference engine in docker](https://github.com/ggilman/strata) (2026-11-26)
+- [Strata Local AI: Run Qwen3.8-Flash-Next on a Gaming PC](https://aitokenprice.com/guides/strata-local-ai) (2026-11-27)
+- [llama.cpp v0.7.0 Adds a GPU Cache for CPU-Offloaded MoE Experts](https://blogs.a2techify.com/ai/engineering/2026/10/21/llama-cpp-moe-gpu-cache.html) (2026-10-30)
+- [Run a model bigger than your VRAM with MoE expert offload](https://vramneeded.com/guides/moe-expert-offload/) (2026-11-21)
