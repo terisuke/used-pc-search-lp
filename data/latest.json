@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T10:37:12.214Z",
+  "generated_at": "2026-11-29T20:40:46.450Z",
   "source": "perplexity-search+gemini",
   "queries": [
     "中古 デスクトップPC RTX 3060 12GB 搭載 価格",
@@ -12,8 +12,8 @@
     "ヤフオク 中古 デスクトップPC RTX 3060 出品"
   ],
   "counts": {
-    "found": 4,
-    "live": 4,
+    "found": 5,
+    "live": 5,
     "kept": 0,
     "sold_out_excluded": 4,
     "verified": 0
