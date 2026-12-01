@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:42:24.724Z",
+  "generated_at": "2026-12-01T07:01:38.047Z",
   "source": "perplexity-search+gemini",
   "queries": [
     "中古 デスクトップPC RTX 3060 12GB 搭載 価格",
@@ -12,11 +12,43 @@
     "ヤフオク 中古 デスクトップPC RTX 3060 出品"
   ],
   "counts": {
-    "found": 3,
-    "live": 3,
-    "kept": 0,
-    "sold_out_excluded": 3,
+    "found": 6,
+    "live": 6,
+    "kept": 1,
+    "sold_out_excluded": 2,
     "verified": 0
   },
-  "items": []
+  "items": [
+    {
+      "id": "6c675428fb35",
+      "shop": "じゃんぱら楽天市場店",
+      "title": "【楽天市場】【中古】NVIDIA 【PC抜き取り品】 GeForce RTX 3060 12GB (GDDR6)【立川フロム中武】保証期間１週間：じゃんぱら楽天市場店",
+      "url": "https://item.rakuten.co.jp/janpara/219069534-219/",
+      "price_yen": 43980,
+      "gpu": "GeForce RTX 3060",
+      "gpu_vram_gb": 12,
+      "cpu": null,
+      "ram_gb": null,
+      "storage": null,
+      "rank": null,
+      "updated_at": "2026-05-24",
+      "factcheck": {
+        "http_status": 200,
+        "verdict": "partial",
+        "checked_at": "2026-12-01T07:03:05.805Z",
+        "issues": [
+          "候補の価格が未取得(null)のため価格の一致を確認できない",
+          "本文が文字化けしており在庫状況や状態等の詳細が確認できない"
+        ],
+        "page_price_yen": 43980,
+        "price_filled_from_page": true
+      },
+      "history": {
+        "first_seen": "2026-12-01T07:01:38.047Z",
+        "last_seen": "2026-12-01T07:01:38.047Z",
+        "prev_price_yen": null,
+        "badge": "new"
+      }
+    }
+  ]
 }
