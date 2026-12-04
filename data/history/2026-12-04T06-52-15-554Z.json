@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-04T06:52:15.554Z",
+  "source": "perplexity-search+gemini",
+  "queries": [
+    "中古 デスクトップPC RTX 3060 12GB 搭載 価格",
+    "中古パソコン RTX 3060 12GB 中古 デスクトップ",
+    "中古 デスクトップPC VRAM 12GB以上 グラボ搭載",
+    "中古 デスクトップPC 64GB メモリ グラフィックス搭載",
+    "じゃんぱら 中古 デスクトップPC RTX 3060",
+    "イオシス 中古 デスクトップPC ゲーミング",
+    "ソフマップ 中古 デスクトップPC RTX",
+    "ヤフオク 中古 デスクトップPC RTX 3060 出品"
+  ],
+  "counts": {
+    "found": 5,
+    "live": 5,
+    "kept": 1,
+    "sold_out_excluded": 1,
+    "verified": 0
+  },
+  "items": [
+    {
+      "id": "61bbf92fabcc",
+      "shop": "ショップ・インバース楽天市場店",
+      "title": "【楽天市場】中古 FRONTIER BTOパソコン FRGAH470/WS371/NTK Core i9 10900F 第10世代 メモリ32GB SSD1TB+HDD2TB グラボ ゲーミング NVIDIA GeForce RTX 307",
+      "url": "https://item.rakuten.co.jp/shop-inverse/80ys0009912/",
+      "price_yen": 139800,
+      "gpu": "NVIDIA GeForce RTX 3070",
+      "gpu_vram_gb": null,
+      "cpu": "Core i9 10900F",
+      "ram_gb": 32,
+      "storage": "SSD1TB+HDD2TB",
+      "rank": "B",
+      "updated_at": "2026-11-28",
+      "factcheck": {
+        "http_status": 200,
+        "verdict": "partial",
+        "checked_at": "2026-12-04T06:53:20.128Z",
+        "issues": [
+          "候補の価格が未取得(null)のため照合不可（ページ価格候補: 139,800円）",
+          "候補のGPU VRAM容量が未取得(null)で本文にも記載なし",
+          "ページ本文の文字化け等により在庫状況を確認できない"
+        ],
+        "page_price_yen": 139800,
+        "price_filled_from_page": true
+      },
+      "history": {
+        "first_seen": "2026-12-04T06:52:15.554Z",
+        "last_seen": "2026-12-04T06:52:15.554Z",
+        "prev_price_yen": null,
+        "badge": "new"
+      }
+    }
+  ]
+}
