@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:53:43.899Z",
+  "generated_at": "2026-12-05T20:40:40.262Z",
   "source": "perplexity-search+gemini",
   "queries": [
     "中古 デスクトップPC RTX 3060 12GB 搭載 価格",
@@ -14,41 +14,9 @@
   "counts": {
     "found": 6,
     "live": 6,
-    "kept": 1,
+    "kept": 0,
     "sold_out_excluded": 0,
     "verified": 0
   },
-  "items": [
-    {
-      "id": "a54f2c7b550c",
-      "shop": "mediator.co.jp",
-      "title": "FRONTIER オリジナルDT（第12世代CPU・RTX 3060）",
-      "url": "https://www.mediator.co.jp/shop/g/g199285/",
-      "price_yen": 129800,
-      "gpu": "RTX 3060",
-      "gpu_vram_gb": null,
-      "cpu": "Core i5 12400F",
-      "ram_gb": 16,
-      "storage": "SSD 512GB",
-      "rank": null,
-      "updated_at": "2026-11-05",
-      "factcheck": {
-        "http_status": 200,
-        "verdict": "partial",
-        "checked_at": "2026-12-05T10:54:31.049Z",
-        "issues": [
-          "候補データの価格・GPU VRAM・商品ランクが未取得(本文では129,800円・VRAM 12GB・機能ランク良品/外観ランク並品)",
-          "主要スペック(タイトル・GPU・CPU・メモリ・ストレージ)は一致"
-        ],
-        "page_price_yen": 129800,
-        "price_filled_from_page": true
-      },
-      "history": {
-        "first_seen": "2026-12-04T17:06:31.532Z",
-        "last_seen": "2026-12-05T10:53:43.899Z",
-        "prev_price_yen": 129800,
-        "badge": null
-      }
-    }
-  ]
+  "items": []
 }
