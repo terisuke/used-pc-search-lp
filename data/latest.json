@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T17:06:31.532Z",
+  "generated_at": "2026-12-05T01:03:55.843Z",
   "source": "perplexity-search+gemini",
   "queries": [
     "中古 デスクトップPC RTX 3060 12GB 搭載 価格",
@@ -35,18 +35,20 @@
       "factcheck": {
         "http_status": 200,
         "verdict": "partial",
-        "checked_at": "2026-12-04T17:07:13.104Z",
+        "checked_at": "2026-12-05T01:04:39.418Z",
         "issues": [
-          "候補の価格が未取得(ページ価格は129,800円以上ではなく129,800円)"
+          "候補データの価格が未取得（ページ価格は129,800円）",
+          "候補データのVRAM容量が未取得（ページ記載は12GB）",
+          "候補データの商品ランクが未取得（ページ記載は機能:良品・外観:並品）"
         ],
         "page_price_yen": 129800,
         "price_filled_from_page": true
       },
       "history": {
         "first_seen": "2026-12-04T17:06:31.532Z",
-        "last_seen": "2026-12-04T17:06:31.532Z",
-        "prev_price_yen": null,
-        "badge": "new"
+        "last_seen": "2026-12-05T01:03:55.843Z",
+        "prev_price_yen": 129800,
+        "badge": null
       }
     }
   ]
