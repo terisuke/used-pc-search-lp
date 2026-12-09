@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:45:00.650Z",
+  "generated_at": "2026-12-09T04:52:31.877Z",
   "source": "perplexity-search+gemini",
   "queries": [
     "中古 デスクトップPC RTX 3060 12GB 搭載 価格",
@@ -12,8 +12,8 @@
     "ヤフオク 中古 デスクトップPC RTX 3060 出品"
   ],
   "counts": {
-    "found": 9,
-    "live": 9,
+    "found": 8,
+    "live": 8,
     "kept": 1,
     "sold_out_excluded": 3,
     "verified": 0
@@ -35,17 +35,17 @@
       "factcheck": {
         "http_status": 200,
         "verdict": "partial",
-        "checked_at": "2026-12-08T18:45:41.252Z",
+        "checked_at": "2026-12-09T04:53:03.950Z",
         "issues": [
-          "候補データの価格(price_yen)がnullのため価格の事前照合が未確認",
-          "候補データのランク(rank)がnullのため状態ランクの事前照合が未確認"
+          "候補の価格(price_yen)がnullで未取得（ページ本文の価格は129,800円）",
+          "候補の商品ランク(rank)がnullで未取得（ページ本文は機能ランク:良品・外観ランク:並品）"
         ],
         "page_price_yen": 129800,
         "price_filled_from_page": true
       },
       "history": {
         "first_seen": "2026-12-07T15:41:02.663Z",
-        "last_seen": "2026-12-08T18:45:00.650Z",
+        "last_seen": "2026-12-09T04:52:31.877Z",
         "prev_price_yen": 129800,
         "badge": null
       }
