@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:52:31.877Z",
+  "generated_at": "2026-12-09T21:20:13.833Z",
   "source": "perplexity-search+gemini",
   "queries": [
     "中古 デスクトップPC RTX 3060 12GB 搭載 価格",
@@ -14,11 +14,40 @@
   "counts": {
     "found": 8,
     "live": 8,
-    "kept": 1,
-    "sold_out_excluded": 3,
+    "kept": 2,
+    "sold_out_excluded": 2,
     "verified": 0
   },
   "items": [
+    {
+      "id": "6e182a106dbc",
+      "shop": "PC Builders JP",
+      "title": "NVIDIA GeForce RTX 3060 12GB の中古相場・価格推移 | PC Builders JP",
+      "url": "https://pcbuilders.wemakesoftware.jp/used/gpu-rtx3060-12g",
+      "price_yen": 57980,
+      "gpu": "NVIDIA GeForce RTX 3060",
+      "gpu_vram_gb": 12,
+      "cpu": null,
+      "ram_gb": null,
+      "storage": null,
+      "rank": null,
+      "updated_at": "2026-12-08",
+      "factcheck": {
+        "http_status": 200,
+        "verdict": "partial",
+        "checked_at": "2026-12-09T21:20:46.448Z",
+        "issues": [
+          "直接の商品販売ページではなく中古相場・価格推移のまとめページであり、最新の在庫状況が確認できない"
+        ],
+        "page_price_yen": 57980
+      },
+      "history": {
+        "first_seen": "2026-12-09T21:20:13.833Z",
+        "last_seen": "2026-12-09T21:20:13.833Z",
+        "prev_price_yen": null,
+        "badge": "new"
+      }
+    },
     {
       "id": "a54f2c7b550c",
       "shop": "パソコン市場",
@@ -35,17 +64,17 @@
       "factcheck": {
         "http_status": 200,
         "verdict": "partial",
-        "checked_at": "2026-12-09T04:53:03.950Z",
+        "checked_at": "2026-12-09T21:20:45.772Z",
         "issues": [
-          "候補の価格(price_yen)がnullで未取得（ページ本文の価格は129,800円）",
-          "候補の商品ランク(rank)がnullで未取得（ページ本文は機能ランク:良品・外観ランク:並品）"
+          "候補データの価格が未取得のため照合不可（ページ価格: 129,800円）",
+          "候補データのランクが未取得（ページ表記: 機能ランク 良品 / 外観ランク 並品）"
         ],
         "page_price_yen": 129800,
         "price_filled_from_page": true
       },
       "history": {
         "first_seen": "2026-12-07T15:41:02.663Z",
-        "last_seen": "2026-12-09T04:52:31.877Z",
+        "last_seen": "2026-12-09T21:20:13.833Z",
         "prev_price_yen": 129800,
         "badge": null
       }
