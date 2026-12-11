@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:30:01.378Z",
+  "generated_at": "2026-12-11T05:58:09.464Z",
   "source": "perplexity-search+gemini",
   "queries": [
     "中古 デスクトップPC RTX 3060 12GB 搭載 価格",
@@ -20,36 +20,6 @@
   },
   "items": [
     {
-      "id": "6e182a106dbc",
-      "shop": "PC Builders JP",
-      "title": "NVIDIA GeForce RTX 3060 12GB の中古相場・価格推移 | PC Builders JP",
-      "url": "https://pcbuilders.wemakesoftware.jp/used/gpu-rtx3060-12g",
-      "price_yen": 57980,
-      "gpu": "NVIDIA GeForce RTX 3060",
-      "gpu_vram_gb": 12,
-      "cpu": null,
-      "ram_gb": null,
-      "storage": null,
-      "rank": null,
-      "updated_at": "2026-12-10",
-      "factcheck": {
-        "http_status": 200,
-        "verdict": "partial",
-        "checked_at": "2026-12-10T10:30:53.987Z",
-        "issues": [
-          "中古相場・価格推移のまとめページであり、直接の在庫状況が確認できない（一部出品は「確認中」）",
-          "57,980円は掲載中の複数出品における現在の中古最安値であり、他の価格帯の出品も混在している"
-        ],
-        "page_price_yen": 57980
-      },
-      "history": {
-        "first_seen": "2026-12-09T21:20:13.833Z",
-        "last_seen": "2026-12-10T10:30:01.378Z",
-        "prev_price_yen": 57980,
-        "badge": null
-      }
-    },
-    {
       "id": "a54f2c7b550c",
       "shop": "mediator.co.jp",
       "title": "FRONTIER オリジナルDT（第12世代CPU・RTX 3060）",
@@ -60,7 +30,7 @@
       "cpu": "Intel Core i5 第12世代 12400F 4.4GHz",
       "ram_gb": 16,
       "storage": "SSD 512GB",
-      "rank": null,
+      "rank": "機能ランク:良品 、 外観ランク:並品",
       "updated_at": "2026-12-05",
       "factcheck": {
         "http_status": 200,
@@ -75,9 +45,35 @@
       },
       "history": {
         "first_seen": "2026-12-07T15:41:02.663Z",
-        "last_seen": "2026-12-10T10:30:01.378Z",
-        "prev_price_yen": 129800,
+        "last_seen": "2026-12-11T05:58:09.464Z",
+        "prev_price_yen": null,
         "badge": null
+      }
+    },
+    {
+      "id": "44a6dc5e0dfe",
+      "shop": "mediator.co.jp",
+      "title": "DOSPARA GALLERIA オリジナルPC (SSD 512GB / RTX 3060 (VRAM：12GB))",
+      "url": "https://www.mediator.co.jp/shop/g/g196735/",
+      "price_yen": null,
+      "gpu": "RTX 3060",
+      "gpu_vram_gb": 12,
+      "cpu": "Intel Core i5 第11世代 11400 4.4GHz",
+      "ram_gb": 32,
+      "storage": "SSD 512GB",
+      "rank": null,
+      "updated_at": "2026-12-08",
+      "factcheck": {
+        "http_status": 200,
+        "verdict": null,
+        "checked_at": null,
+        "issues": []
+      },
+      "history": {
+        "first_seen": "2026-12-11T05:58:09.464Z",
+        "last_seen": "2026-12-11T05:58:09.464Z",
+        "prev_price_yen": null,
+        "badge": "new"
       }
     },
     {
@@ -101,9 +97,9 @@
       },
       "history": {
         "first_seen": "2026-12-10T10:30:01.378Z",
-        "last_seen": "2026-12-10T10:30:01.378Z",
+        "last_seen": "2026-12-11T05:58:09.464Z",
         "prev_price_yen": null,
-        "badge": "new"
+        "badge": null
       }
     }
   ]
