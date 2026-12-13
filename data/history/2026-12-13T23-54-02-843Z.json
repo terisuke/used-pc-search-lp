@@ -1,0 +1,75 @@
+{
+  "generated_at": "2026-12-13T23:54:02.843Z",
+  "source": "perplexity-search+gemini",
+  "queries": [
+    "中古 デスクトップPC RTX 3060 12GB 搭載 価格",
+    "中古パソコン RTX 3060 12GB 中古 デスクトップ",
+    "中古 デスクトップPC VRAM 12GB以上 グラボ搭載",
+    "中古 デスクトップPC 64GB メモリ グラフィックス搭載",
+    "じゃんぱら 中古 デスクトップPC RTX 3060",
+    "イオシス 中古 デスクトップPC ゲーミング",
+    "ソフマップ 中古 デスクトップPC RTX",
+    "ヤフオク 中古 デスクトップPC RTX 3060 出品"
+  ],
+  "counts": {
+    "found": 7,
+    "live": 7,
+    "kept": 2,
+    "sold_out_excluded": 3,
+    "verified": 0
+  },
+  "items": [
+    {
+      "id": "3f290ebb4b31",
+      "shop": "pckujira.jp",
+      "title": "ゲーミングpc 生成AIにも強い！RTX3060ゲーミング！ 中古パソコン 中古 デスクトップパソコン Office付き RTX3060 VRAM 12GB 動画編集 配信 マイクラ フォートナイト Apex 1点もの Windows11 ",
+      "url": "https://www.pckujira.jp/view/item/000000042497",
+      "price_yen": null,
+      "gpu": "RTX3060",
+      "gpu_vram_gb": 12,
+      "cpu": "Ryzen5",
+      "ram_gb": 16,
+      "storage": null,
+      "rank": null,
+      "updated_at": "2026-12-11",
+      "factcheck": {
+        "http_status": 200,
+        "verdict": null,
+        "checked_at": null,
+        "issues": []
+      },
+      "history": {
+        "first_seen": "2026-12-13T23:54:02.843Z",
+        "last_seen": "2026-12-13T23:54:02.843Z",
+        "prev_price_yen": null,
+        "badge": "new"
+      }
+    },
+    {
+      "id": "a812be1c70d8",
+      "shop": "pckujira.jp",
+      "title": "ゲーミングpc 最強クラス！ほとんどのゲームが快適！ 中古パソコン 中古 デスクトップパソコン Office付き RTX3060 第12世代 動画編集 配信 マイクラ フォートナイト Apex 1点もの Windows11 Home mou",
+      "url": "https://www.pckujira.jp/view/item/000000042137?category_page_id=gaming",
+      "price_yen": null,
+      "gpu": "RTX3060",
+      "gpu_vram_gb": null,
+      "cpu": "第12世代 Core i7",
+      "ram_gb": 32,
+      "storage": null,
+      "rank": null,
+      "updated_at": "2026-12-11",
+      "factcheck": {
+        "http_status": 200,
+        "verdict": null,
+        "checked_at": null,
+        "issues": []
+      },
+      "history": {
+        "first_seen": "2026-12-13T23:54:02.843Z",
+        "last_seen": "2026-12-13T23:54:02.843Z",
+        "prev_price_yen": null,
+        "badge": "new"
+      }
+    }
+  ]
+}
