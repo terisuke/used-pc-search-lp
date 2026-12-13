@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T14:55:24.595Z",
+  "generated_at": "2026-12-13T06:29:54.797Z",
   "source": "perplexity-search+gemini",
   "queries": [
     "中古 デスクトップPC RTX 3060 12GB 搭載 価格",
@@ -12,64 +12,11 @@
     "ヤフオク 中古 デスクトップPC RTX 3060 出品"
   ],
   "counts": {
-    "found": 14,
-    "live": 14,
-    "kept": 2,
+    "found": 10,
+    "live": 10,
+    "kept": 0,
     "sold_out_excluded": 5,
     "verified": 0
   },
-  "items": [
-    {
-      "id": "598978279dc9",
-      "shop": "mediator.co.jp",
-      "title": "mouse computer Z5-Z490 (SSD 1TB / RTX 3060 (VRAM：12GB))",
-      "url": "https://www.mediator.co.jp/shop/g/g195452/",
-      "price_yen": null,
-      "gpu": "RTX 3060",
-      "gpu_vram_gb": 12,
-      "cpu": "Intel Core i7 第10世代 10700K 5.1GHz",
-      "ram_gb": 32,
-      "storage": "SSD 1024GB",
-      "rank": null,
-      "updated_at": "2026-12-04",
-      "factcheck": {
-        "http_status": 200,
-        "verdict": null,
-        "checked_at": null,
-        "issues": []
-      },
-      "history": {
-        "first_seen": "2026-12-12T14:55:24.595Z",
-        "last_seen": "2026-12-12T14:55:24.595Z",
-        "prev_price_yen": null,
-        "badge": "new"
-      }
-    },
-    {
-      "id": "904f5e90d70d",
-      "shop": "mediator.co.jp",
-      "title": "mouse computer オリジナルDT (SSD 512GB / RTX 3060(VRAM:12GB))",
-      "url": "https://www.mediator.co.jp/shop/g/g186970/",
-      "price_yen": null,
-      "gpu": "RTX 3060",
-      "gpu_vram_gb": 12,
-      "cpu": "AMD Ryzen 5 5600X 3.7GHz",
-      "ram_gb": 32,
-      "storage": "SSD 512GB",
-      "rank": null,
-      "updated_at": "2026-12-06",
-      "factcheck": {
-        "http_status": 200,
-        "verdict": null,
-        "checked_at": null,
-        "issues": []
-      },
-      "history": {
-        "first_seen": "2026-12-11T23:43:14.001Z",
-        "last_seen": "2026-12-12T14:55:24.595Z",
-        "prev_price_yen": null,
-        "badge": null
-      }
-    }
-  ]
+  "items": []
 }
