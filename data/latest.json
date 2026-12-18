@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:21:44.153Z",
+  "generated_at": "2026-12-18T22:09:51.125Z",
   "source": "perplexity-search+gemini",
   "queries": [
     "中古 デスクトップPC RTX 3060 12GB 搭載 価格",
@@ -14,24 +14,24 @@
   "counts": {
     "found": 10,
     "live": 10,
-    "kept": 7,
-    "sold_out_excluded": 3,
+    "kept": 6,
+    "sold_out_excluded": 4,
     "verified": 0
   },
   "items": [
     {
-      "id": "06d818b173f8",
+      "id": "93472c667804",
       "shop": "pckujira.jp",
       "title": "ゲーミングpc 生成AIにも強い！ 中古パソコン 中古 デスクトップパソコン Office付き RTX3060 GDDR6 12GB 動画編集 配信 マイクラ フォートナイト Apex 1点もの Windows11 Home Thirdwa",
-      "url": "https://www.pckujira.jp/view/item/000000044727?category_page_id=gaming",
+      "url": "https://www.pckujira.jp/view/item/000000044727?category_page_id=rtx3060",
       "price_yen": 118000,
       "gpu": "NVIDIA GeForce RTX 3060",
       "gpu_vram_gb": 12,
       "cpu": "Ryzen7 3700X",
       "ram_gb": 16,
-      "storage": "SSD1000GB",
+      "storage": "SSD 1000GB",
       "rank": null,
-      "updated_at": "2026-12-16",
+      "updated_at": "2026-12-18",
       "factcheck": {
         "http_status": 200,
         "verdict": null,
@@ -39,10 +39,10 @@
         "issues": []
       },
       "history": {
-        "first_seen": "2026-12-17T22:14:18.374Z",
-        "last_seen": "2026-12-18T16:21:44.153Z",
-        "prev_price_yen": 118000,
-        "badge": null
+        "first_seen": "2026-12-18T22:09:51.125Z",
+        "last_seen": "2026-12-18T22:09:51.125Z",
+        "prev_price_yen": null,
+        "badge": "new"
       }
     },
     {
@@ -61,45 +61,20 @@
       "factcheck": {
         "http_status": 200,
         "verdict": "partial",
-        "checked_at": "2026-12-18T16:23:00.929Z",
+        "checked_at": "2026-12-18T22:11:12.367Z",
         "issues": [
-          "候補データで価格とストレージが未取得(null)のため完全一致を確認できない",
-          "本文に文字化けがあり本商品の価格が直接記載されていない(スクリプト候補から114,999円と推定、他の価格は関連商品や延長保証のもの)"
+          "候補データの価格が未取得(null)のため価格照合不可(価格候補は114,999円、他価格は関連商品・保証プランの表記) ",
+          "候補データのストレージ情報が未取得(ページ本文では512GB SSD NVMe) ",
+          "ページ本文に文字化けがあり、在庫状況の明記が確認できない"
         ],
         "page_price_yen": 114999,
         "price_filled_from_page": true
       },
       "history": {
         "first_seen": "2026-12-17T08:35:31.357Z",
-        "last_seen": "2026-12-18T16:21:44.153Z",
-        "prev_price_yen": null,
+        "last_seen": "2026-12-18T22:09:51.125Z",
+        "prev_price_yen": 114999,
         "badge": null
-      }
-    },
-    {
-      "id": "3f290ebb4b31",
-      "shop": "pckujira.jp",
-      "title": "ゲーミングpc 生成AIにも強い！RTX3060ゲーミング！ 中古パソコン 中古 デスクトップパソコン Office付き RTX3060 VRAM 12GB 動画編集 配信 マイクラ フォートナイト Apex 1点もの Windows11 ",
-      "url": "https://www.pckujira.jp/view/item/000000042497",
-      "price_yen": null,
-      "gpu": "NVIDIA GeForce RTX 3060",
-      "gpu_vram_gb": 12,
-      "cpu": "Ryzen5 5600X",
-      "ram_gb": 16,
-      "storage": "SSD512GB",
-      "rank": null,
-      "updated_at": "2026-12-16",
-      "factcheck": {
-        "http_status": 200,
-        "verdict": null,
-        "checked_at": null,
-        "issues": []
-      },
-      "history": {
-        "first_seen": "2026-12-18T16:21:44.153Z",
-        "last_seen": "2026-12-18T16:21:44.153Z",
-        "prev_price_yen": null,
-        "badge": "new"
       }
     },
     {
@@ -123,9 +98,9 @@
       },
       "history": {
         "first_seen": "2026-12-18T16:21:44.153Z",
-        "last_seen": "2026-12-18T16:21:44.153Z",
+        "last_seen": "2026-12-18T22:09:51.125Z",
         "prev_price_yen": null,
-        "badge": "new"
+        "badge": null
       }
     },
     {
@@ -149,7 +124,7 @@
       },
       "history": {
         "first_seen": "2026-12-18T01:33:35.127Z",
-        "last_seen": "2026-12-18T16:21:44.153Z",
+        "last_seen": "2026-12-18T22:09:51.125Z",
         "prev_price_yen": null,
         "badge": null
       }
@@ -162,11 +137,11 @@
       "price_yen": null,
       "gpu": "NVIDIA GeForce RTX 3050",
       "gpu_vram_gb": 6,
-      "cpu": "Intel Corei7 13620H",
+      "cpu": "Core i7 13620H",
       "ram_gb": 64,
-      "storage": "512 GB SSD NVMe",
+      "storage": "SSD512GB",
       "rank": null,
-      "updated_at": "2026-12-16",
+      "updated_at": "2026-12-18",
       "factcheck": {
         "http_status": 200,
         "verdict": null,
@@ -175,9 +150,9 @@
       },
       "history": {
         "first_seen": "2026-12-18T16:21:44.153Z",
-        "last_seen": "2026-12-18T16:21:44.153Z",
+        "last_seen": "2026-12-18T22:09:51.125Z",
         "prev_price_yen": null,
-        "badge": "new"
+        "badge": null
       }
     },
     {
@@ -201,7 +176,7 @@
       },
       "history": {
         "first_seen": "2026-12-18T08:27:42.588Z",
-        "last_seen": "2026-12-18T16:21:44.153Z",
+        "last_seen": "2026-12-18T22:09:51.125Z",
         "prev_price_yen": null,
         "badge": null
       }
