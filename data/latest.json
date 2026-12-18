@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:27:42.588Z",
+  "generated_at": "2026-12-18T16:21:44.153Z",
   "source": "perplexity-search+gemini",
   "queries": [
     "中古 デスクトップPC RTX 3060 12GB 搭載 価格",
@@ -12,10 +12,10 @@
     "ヤフオク 中古 デスクトップPC RTX 3060 出品"
   ],
   "counts": {
-    "found": 14,
-    "live": 14,
-    "kept": 8,
-    "sold_out_excluded": 5,
+    "found": 10,
+    "live": 10,
+    "kept": 7,
+    "sold_out_excluded": 3,
     "verified": 0
   },
   "items": [
@@ -29,7 +29,7 @@
       "gpu_vram_gb": 12,
       "cpu": "Ryzen7 3700X",
       "ram_gb": 16,
-      "storage": "SSD 1000GB",
+      "storage": "SSD1000GB",
       "rank": null,
       "updated_at": "2026-12-16",
       "factcheck": {
@@ -40,33 +40,7 @@
       },
       "history": {
         "first_seen": "2026-12-17T22:14:18.374Z",
-        "last_seen": "2026-12-18T08:27:42.588Z",
-        "prev_price_yen": 118000,
-        "badge": null
-      }
-    },
-    {
-      "id": "93472c667804",
-      "shop": "pckujira.jp",
-      "title": "ゲーミングpc 生成AIにも強い！ 中古パソコン 中古 デスクトップパソコン Office付き RTX3060 GDDR6 12GB 動画編集 配信 マイクラ フォートナイト Apex 1点もの Windows11 Home Thirdwa",
-      "url": "https://www.pckujira.jp/view/item/000000044727?category_page_id=rtx3060",
-      "price_yen": 118000,
-      "gpu": "NVIDIA GeForce RTX 3060",
-      "gpu_vram_gb": 12,
-      "cpu": "Ryzen7 3700X",
-      "ram_gb": 16,
-      "storage": "SSD 1000GB",
-      "rank": null,
-      "updated_at": "2026-12-16",
-      "factcheck": {
-        "http_status": 200,
-        "verdict": null,
-        "checked_at": null,
-        "issues": []
-      },
-      "history": {
-        "first_seen": "2026-12-18T01:33:35.127Z",
-        "last_seen": "2026-12-18T08:27:42.588Z",
+        "last_seen": "2026-12-18T16:21:44.153Z",
         "prev_price_yen": 118000,
         "badge": null
       }
@@ -76,7 +50,7 @@
       "shop": "中古パソコン ＰＣエコ",
       "title": "【楽天市場】ゲーミングpc 中古パソコン 中古 デスクトップパソコン Office付き RTX3060 VRAM 12GB 動画編集 配信 マイクラ フォートナイト Apex 1点もの Windows11 Home DELL Alienwa",
       "url": "https://item.rakuten.co.jp/pceco/yg7598w26/?variantId=yg7598w26",
-      "price_yen": null,
+      "price_yen": 114999,
       "gpu": "RTX3060",
       "gpu_vram_gb": 12,
       "cpu": "Ryzen5",
@@ -86,15 +60,72 @@
       "updated_at": "2026-08-17",
       "factcheck": {
         "http_status": 200,
+        "verdict": "partial",
+        "checked_at": "2026-12-18T16:23:00.929Z",
+        "issues": [
+          "候補データで価格とストレージが未取得(null)のため完全一致を確認できない",
+          "本文に文字化けがあり本商品の価格が直接記載されていない(スクリプト候補から114,999円と推定、他の価格は関連商品や延長保証のもの)"
+        ],
+        "page_price_yen": 114999,
+        "price_filled_from_page": true
+      },
+      "history": {
+        "first_seen": "2026-12-17T08:35:31.357Z",
+        "last_seen": "2026-12-18T16:21:44.153Z",
+        "prev_price_yen": null,
+        "badge": null
+      }
+    },
+    {
+      "id": "3f290ebb4b31",
+      "shop": "pckujira.jp",
+      "title": "ゲーミングpc 生成AIにも強い！RTX3060ゲーミング！ 中古パソコン 中古 デスクトップパソコン Office付き RTX3060 VRAM 12GB 動画編集 配信 マイクラ フォートナイト Apex 1点もの Windows11 ",
+      "url": "https://www.pckujira.jp/view/item/000000042497",
+      "price_yen": null,
+      "gpu": "NVIDIA GeForce RTX 3060",
+      "gpu_vram_gb": 12,
+      "cpu": "Ryzen5 5600X",
+      "ram_gb": 16,
+      "storage": "SSD512GB",
+      "rank": null,
+      "updated_at": "2026-12-16",
+      "factcheck": {
+        "http_status": 200,
         "verdict": null,
         "checked_at": null,
         "issues": []
       },
       "history": {
-        "first_seen": "2026-12-17T08:35:31.357Z",
-        "last_seen": "2026-12-18T08:27:42.588Z",
+        "first_seen": "2026-12-18T16:21:44.153Z",
+        "last_seen": "2026-12-18T16:21:44.153Z",
         "prev_price_yen": null,
-        "badge": null
+        "badge": "new"
+      }
+    },
+    {
+      "id": "fcefccfbd7e0",
+      "shop": "pckujira.jp",
+      "title": "ゲーミングpc 大人気のXPS！第12世代で勝利を掴め！！ 中古パソコン 中古 デスクトップパソコン Office付き RTX3060 第12世代 動画編集 配信 マイクラ フォートナイト Apex 1点もの 訳あり Windows11 H",
+      "url": "https://www.pckujira.jp/view/item/000000045598",
+      "price_yen": null,
+      "gpu": "NVIDIA GeForce RTX 3060",
+      "gpu_vram_gb": 12,
+      "cpu": "Corei7 12700",
+      "ram_gb": 16,
+      "storage": "SSD1000GB",
+      "rank": null,
+      "updated_at": "2026-12-16",
+      "factcheck": {
+        "http_status": 200,
+        "verdict": null,
+        "checked_at": null,
+        "issues": []
+      },
+      "history": {
+        "first_seen": "2026-12-18T16:21:44.153Z",
+        "last_seen": "2026-12-18T16:21:44.153Z",
+        "prev_price_yen": null,
+        "badge": "new"
       }
     },
     {
@@ -105,9 +136,9 @@
       "price_yen": null,
       "gpu": "NVIDIA GeForce RTX 3060",
       "gpu_vram_gb": 12,
-      "cpu": "Core i7 12700KF",
+      "cpu": "Corei7 12700KF",
       "ram_gb": 32,
-      "storage": "SSD 1000GB",
+      "storage": "SSD1000GB",
       "rank": null,
       "updated_at": "2026-12-16",
       "factcheck": {
@@ -118,9 +149,35 @@
       },
       "history": {
         "first_seen": "2026-12-18T01:33:35.127Z",
-        "last_seen": "2026-12-18T08:27:42.588Z",
+        "last_seen": "2026-12-18T16:21:44.153Z",
         "prev_price_yen": null,
         "badge": null
+      }
+    },
+    {
+      "id": "53549e186dfb",
+      "shop": "pckujira.jp",
+      "title": "ゲーミングpc プロ並みの作業空間、64GBメモリで実現！！ 中古パソコン 中古 デスクトップパソコン Office付き RTX3050 第13世代 大容量メモリ 64GB 動画編集 配信 マイクラ フォートナイト Apex 1点もの 14",
+      "url": "https://www.pckujira.jp/view/item/000000043478",
+      "price_yen": null,
+      "gpu": "NVIDIA GeForce RTX 3050",
+      "gpu_vram_gb": 6,
+      "cpu": "Intel Corei7 13620H",
+      "ram_gb": 64,
+      "storage": "512 GB SSD NVMe",
+      "rank": null,
+      "updated_at": "2026-12-16",
+      "factcheck": {
+        "http_status": 200,
+        "verdict": null,
+        "checked_at": null,
+        "issues": []
+      },
+      "history": {
+        "first_seen": "2026-12-18T16:21:44.153Z",
+        "last_seen": "2026-12-18T16:21:44.153Z",
+        "prev_price_yen": null,
+        "badge": "new"
       }
     },
     {
@@ -129,11 +186,11 @@
       "title": "MousePro ゲーミングPC MOUSE DAIVFX-A7G7T 超高性能CPU AMD Ryzen9-7950X3D モンスター級メモリ64GB 中古パソコン グラフィックスRTX4070ti 中古デスクトップパソコン : Ecos",
       "url": "https://store.shopping.yahoo.co.jp/eco-stage-japan/nt-cel-014.html",
       "price_yen": null,
-      "gpu": "RTX 4070 Ti",
+      "gpu": "RTX4070Ti",
       "gpu_vram_gb": 12,
       "cpu": "AMD Ryzen9-7950X3D",
       "ram_gb": 64,
-      "storage": "SSD 1TB + HDD 1TB",
+      "storage": "SSD1TB+HDD1TB",
       "rank": null,
       "updated_at": "2026-05-10",
       "factcheck": {
@@ -144,87 +201,9 @@
       },
       "history": {
         "first_seen": "2026-12-18T08:27:42.588Z",
-        "last_seen": "2026-12-18T08:27:42.588Z",
+        "last_seen": "2026-12-18T16:21:44.153Z",
         "prev_price_yen": null,
-        "badge": "new"
-      }
-    },
-    {
-      "id": "9039b66ed784",
-      "shop": "じゃんぱら楽天市場店",
-      "title": "【楽天市場】【中古】NVIDIA 【PC抜き取り品】 GeForce RTX 3060 12GB (GDDR6)【広島】保証期間１週間：じゃんぱら楽天市場店",
-      "url": "https://item.rakuten.co.jp/janpara/88253298-88/",
-      "price_yen": null,
-      "gpu": "NVIDIA GeForce RTX 3060",
-      "gpu_vram_gb": 12,
-      "cpu": null,
-      "ram_gb": null,
-      "storage": null,
-      "rank": null,
-      "updated_at": "2026-11-20",
-      "factcheck": {
-        "http_status": 200,
-        "verdict": null,
-        "checked_at": null,
-        "issues": []
-      },
-      "history": {
-        "first_seen": "2026-12-18T08:27:42.588Z",
-        "last_seen": "2026-12-18T08:27:42.588Z",
-        "prev_price_yen": null,
-        "badge": "new"
-      }
-    },
-    {
-      "id": "9d1a1f09f4d5",
-      "shop": "じゃんぱら楽天市場店",
-      "title": "【中古】NVIDIA 【PC抜き取り品】 GeForce RTX 3060 12GB (GDDR6)【熊本】保証期間１週間",
-      "url": "https://item.rakuten.co.jp/janpara/91047311-91/",
-      "price_yen": null,
-      "gpu": "NVIDIA GeForce RTX 3060",
-      "gpu_vram_gb": 12,
-      "cpu": null,
-      "ram_gb": null,
-      "storage": null,
-      "rank": null,
-      "updated_at": "2026-10-11",
-      "factcheck": {
-        "http_status": 200,
-        "verdict": null,
-        "checked_at": null,
-        "issues": []
-      },
-      "history": {
-        "first_seen": "2026-12-18T08:27:42.588Z",
-        "last_seen": "2026-12-18T08:27:42.588Z",
-        "prev_price_yen": null,
-        "badge": "new"
-      }
-    },
-    {
-      "id": "6ef884f2ed82",
-      "shop": "じゃんぱら楽天市場店",
-      "title": "【中古】NVIDIA 【PC抜き取り品】 GeForce RTX 3060 12GB (GDDR6)【川崎】保証期間１週間",
-      "url": "https://item.rakuten.co.jp/janpara/72367846-72/",
-      "price_yen": null,
-      "gpu": "NVIDIA GeForce RTX 3060",
-      "gpu_vram_gb": 12,
-      "cpu": null,
-      "ram_gb": null,
-      "storage": null,
-      "rank": null,
-      "updated_at": "2026-11-11",
-      "factcheck": {
-        "http_status": 200,
-        "verdict": null,
-        "checked_at": null,
-        "issues": []
-      },
-      "history": {
-        "first_seen": "2026-12-18T08:27:42.588Z",
-        "last_seen": "2026-12-18T08:27:42.588Z",
-        "prev_price_yen": null,
-        "badge": "new"
+        "badge": null
       }
     }
   ]
