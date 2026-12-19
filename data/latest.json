@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:52:54.489Z",
+  "generated_at": "2026-12-19T23:10:20.834Z",
   "source": "perplexity-search+gemini",
   "queries": [
     "中古 デスクトップPC RTX 3060 12GB 搭載 価格",
@@ -12,19 +12,45 @@
     "ヤフオク 中古 デスクトップPC RTX 3060 出品"
   ],
   "counts": {
-    "found": 8,
-    "live": 8,
-    "kept": 2,
-    "sold_out_excluded": 4,
+    "found": 7,
+    "live": 7,
+    "kept": 3,
+    "sold_out_excluded": 3,
     "verified": 0
   },
   "items": [
+    {
+      "id": "93472c667804",
+      "shop": "pckujira.jp",
+      "title": "ゲーミングpc 生成AIにも強い！ 中古パソコン 中古 デスクトップパソコン Office付き RTX3060 GDDR6 12GB 動画編集 配信 マイクラ フォートナイト Apex 1点もの Windows11 Home Thirdwa",
+      "url": "https://www.pckujira.jp/view/item/000000044727?category_page_id=rtx3060",
+      "price_yen": 118000,
+      "gpu": "NVIDIA GeForce RTX 3060",
+      "gpu_vram_gb": 12,
+      "cpu": "Ryzen7 3700X",
+      "ram_gb": 16,
+      "storage": "SSD1000GB",
+      "rank": null,
+      "updated_at": "2026-12-18",
+      "factcheck": {
+        "http_status": 200,
+        "verdict": null,
+        "checked_at": null,
+        "issues": []
+      },
+      "history": {
+        "first_seen": "2026-12-19T23:10:20.834Z",
+        "last_seen": "2026-12-19T23:10:20.834Z",
+        "prev_price_yen": null,
+        "badge": "new"
+      }
+    },
     {
       "id": "2f07560fe8ec",
       "shop": "Ecostation Store",
       "title": "MousePro ゲーミングPC MOUSE DAIVFX-A7G7T 超高性能CPU AMD Ryzen9-7950X3D モンスター級メモリ64GB 中古パソコン グラフィックスRTX4070ti 中古デスクトップパソコン : Ecos",
       "url": "https://store.shopping.yahoo.co.jp/eco-stage-japan/nt-cel-014.html",
-      "price_yen": null,
+      "price_yen": 35999,
       "gpu": "RTX4070Ti",
       "gpu_vram_gb": 12,
       "cpu": "AMD Ryzen9-7950X3D",
@@ -35,37 +61,37 @@
       "factcheck": {
         "http_status": 200,
         "verdict": "mismatch",
-        "checked_at": "2026-12-19T14:19:50.312Z",
+        "checked_at": "2026-12-19T23:11:13.292Z",
         "issues": [
-          "完全に別商品（候補はMouseProデスクトップPC、ページはEPSONノートPC）",
-          "CPUが不一致（候補: Ryzen9-7950X3D、ページ: Corei7第8世代）",
-          "メモリが不一致（候補: 64GB、ページ: 16GB）",
-          "ストレージが不一致（候補: SSD1TB+HDD1TB、ページ: SSD256GB）",
-          "GPU（RTX4070Ti）の記載なし"
+          "候補と別商品（MouseProデスクトップPCではなくEPSONノートPC）",
+          "CPUが不一致（候補:Ryzen9-7950X3D / ページ:Core i7第8世代）",
+          "GPU(RTX4070Ti)の記載なし",
+          "メモリが不一致（候補:64GB / ページ:16GB）",
+          "ストレージが不一致（候補:SSD1TB+HDD1TB / ページ:SSD256GB）"
         ],
         "page_price_yen": 35999,
         "price_filled_from_page": true
       },
       "history": {
         "first_seen": "2026-12-18T08:27:42.588Z",
-        "last_seen": "2026-12-19T19:52:54.489Z",
-        "prev_price_yen": 35999,
+        "last_seen": "2026-12-19T23:10:20.834Z",
+        "prev_price_yen": null,
         "badge": null
       }
     },
     {
-      "id": "17a3265c3626",
-      "shop": "じゃんぱら楽天市場店",
-      "title": "【楽天市場】【中古】MSI GeForce RTX 3060 VENTUS 2X 12G OC RTX3060/12GB(GDDR6)/PCI-E【ECセンター】保証期間１週間：じゃんぱら楽天市場店",
-      "url": "https://item.rakuten.co.jp/janpara/108182148-222/",
+      "id": "53549e186dfb",
+      "shop": "pckujira.jp",
+      "title": "ゲーミングpc プロ並みの作業空間、64GBメモリで実現！！ 中古パソコン 中古 デスクトップパソコン Office付き RTX3050 第13世代 大容量メモリ 64GB 動画編集 配信 マイクラ フォートナイト Apex 1点もの 14",
+      "url": "https://www.pckujira.jp/view/item/000000043478",
       "price_yen": null,
-      "gpu": "GeForce RTX3060",
-      "gpu_vram_gb": 12,
-      "cpu": null,
-      "ram_gb": null,
-      "storage": null,
+      "gpu": "NVIDIA GeForce RTX 3050",
+      "gpu_vram_gb": 6,
+      "cpu": "Corei7 13620H",
+      "ram_gb": 64,
+      "storage": "SSD512GB",
       "rank": null,
-      "updated_at": "2026-11-19",
+      "updated_at": "2026-12-18",
       "factcheck": {
         "http_status": 200,
         "verdict": null,
@@ -73,8 +99,8 @@
         "issues": []
       },
       "history": {
-        "first_seen": "2026-12-19T19:52:54.489Z",
-        "last_seen": "2026-12-19T19:52:54.489Z",
+        "first_seen": "2026-12-19T23:10:20.834Z",
+        "last_seen": "2026-12-19T23:10:20.834Z",
         "prev_price_yen": null,
         "badge": "new"
       }
