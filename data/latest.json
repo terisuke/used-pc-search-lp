@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:16:25.030Z",
+  "generated_at": "2026-12-20T12:35:53.994Z",
   "source": "perplexity-search+gemini",
   "queries": [
     "中古 デスクトップPC RTX 3060 12GB 搭載 価格",
@@ -14,8 +14,8 @@
   "counts": {
     "found": 12,
     "live": 12,
-    "kept": 7,
-    "sold_out_excluded": 4,
+    "kept": 8,
+    "sold_out_excluded": 3,
     "verified": 0
   },
   "items": [
@@ -35,25 +35,24 @@
       "factcheck": {
         "http_status": 200,
         "verdict": "mismatch",
-        "checked_at": "2026-12-20T05:17:34.336Z",
+        "checked_at": "2026-12-20T12:37:17.691Z",
         "issues": [
-          "このオークションは終了しており購入不可",
-          "候補データの価格が未取得（ページ価格は84,700円税込）"
+          "オークションが終了しているため購入不可"
         ],
         "page_price_yen": 84700,
         "price_filled_from_page": true
       },
       "history": {
         "first_seen": "2026-12-20T05:16:25.030Z",
-        "last_seen": "2026-12-20T05:16:25.030Z",
-        "prev_price_yen": null,
-        "badge": "new"
+        "last_seen": "2026-12-20T12:35:53.994Z",
+        "prev_price_yen": 84700,
+        "badge": null
       }
     },
     {
       "id": "2f07560fe8ec",
       "shop": "Ecostation Store",
-      "title": "MousePro ゲーミングPC MOUSE DAIVFX-A7G7T 超高性能CPU AMD Ryzen9-7950X3D モンスター級メモリ64GB 中古パソコン グラフィックスRTX4070ti 中古デスクトップパソコン",
+      "title": "MousePro ゲーミングPC MOUSE DAIVFX-A7G7T 超高性能CPU AMD Ryzen9-7950X3D モンスター級メモリ64GB 中古パソコン グラフィックスRTX4070ti 中古デスクトップパソコン : Ecos",
       "url": "https://store.shopping.yahoo.co.jp/eco-stage-japan/nt-cel-014.html",
       "price_yen": null,
       "gpu": "RTX4070Ti",
@@ -79,8 +78,8 @@
       },
       "history": {
         "first_seen": "2026-12-18T08:27:42.588Z",
-        "last_seen": "2026-12-20T05:16:25.030Z",
-        "prev_price_yen": 35999,
+        "last_seen": "2026-12-20T12:35:53.994Z",
+        "prev_price_yen": null,
         "badge": null
       }
     },
@@ -105,7 +104,59 @@
       },
       "history": {
         "first_seen": "2026-12-19T23:10:20.834Z",
-        "last_seen": "2026-12-20T05:16:25.030Z",
+        "last_seen": "2026-12-20T12:35:53.994Z",
+        "prev_price_yen": null,
+        "badge": null
+      }
+    },
+    {
+      "id": "13d6168d08a5",
+      "shop": "じゃんぱら楽天市場店",
+      "title": "【楽天市場】【中古】MSI GeForce RTX 3060 VENTUS 2X 12G OC RTX3060(LHR)/12GB(GDDR6)/PCI-E【ECセンター】保証期間１週間：じゃんぱら楽天市場店",
+      "url": "https://item.rakuten.co.jp/janpara/108207719-222/",
+      "price_yen": null,
+      "gpu": "GeForce RTX 3060",
+      "gpu_vram_gb": 12,
+      "cpu": null,
+      "ram_gb": null,
+      "storage": null,
+      "rank": null,
+      "updated_at": "2026-09-21",
+      "factcheck": {
+        "http_status": 200,
+        "verdict": null,
+        "checked_at": null,
+        "issues": []
+      },
+      "history": {
+        "first_seen": "2026-12-20T05:16:25.030Z",
+        "last_seen": "2026-12-20T12:35:53.994Z",
+        "prev_price_yen": null,
+        "badge": null
+      }
+    },
+    {
+      "id": "9039b66ed784",
+      "shop": "じゃんぱら楽天市場店",
+      "title": "【楽天市場】【中古】NVIDIA 【PC抜き取り品】 GeForce RTX 3060 12GB (GDDR6)【広島】保証期間１週間：じゃんぱら楽天市場店",
+      "url": "https://item.rakuten.co.jp/janpara/88253298-88/",
+      "price_yen": null,
+      "gpu": "GeForce RTX 3060",
+      "gpu_vram_gb": 12,
+      "cpu": null,
+      "ram_gb": null,
+      "storage": null,
+      "rank": null,
+      "updated_at": "2026-11-20",
+      "factcheck": {
+        "http_status": 200,
+        "verdict": null,
+        "checked_at": null,
+        "issues": []
+      },
+      "history": {
+        "first_seen": "2026-12-20T05:16:25.030Z",
+        "last_seen": "2026-12-20T12:35:53.994Z",
         "prev_price_yen": null,
         "badge": null
       }
@@ -131,61 +182,9 @@
       },
       "history": {
         "first_seen": "2026-12-20T05:16:25.030Z",
-        "last_seen": "2026-12-20T05:16:25.030Z",
+        "last_seen": "2026-12-20T12:35:53.994Z",
         "prev_price_yen": null,
-        "badge": "new"
-      }
-    },
-    {
-      "id": "13d6168d08a5",
-      "shop": "じゃんぱら楽天市場店",
-      "title": "【楽天市場】【中古】MSI GeForce RTX 3060 VENTUS 2X 12G OC RTX3060(LHR)/12GB(GDDR6)/PCI-E【ECセンター】保証期間１週間：じゃんぱら楽天市場店",
-      "url": "https://item.rakuten.co.jp/janpara/108207719-222/",
-      "price_yen": null,
-      "gpu": "GeForce RTX 3060",
-      "gpu_vram_gb": 12,
-      "cpu": null,
-      "ram_gb": null,
-      "storage": null,
-      "rank": null,
-      "updated_at": "2026-09-21",
-      "factcheck": {
-        "http_status": 200,
-        "verdict": null,
-        "checked_at": null,
-        "issues": []
-      },
-      "history": {
-        "first_seen": "2026-12-20T05:16:25.030Z",
-        "last_seen": "2026-12-20T05:16:25.030Z",
-        "prev_price_yen": null,
-        "badge": "new"
-      }
-    },
-    {
-      "id": "9039b66ed784",
-      "shop": "じゃんぱら楽天市場店",
-      "title": "【楽天市場】【中古】NVIDIA 【PC抜き取り品】 GeForce RTX 3060 12GB (GDDR6)【広島】保証期間１週間：じゃんぱら楽天市場店",
-      "url": "https://item.rakuten.co.jp/janpara/88253298-88/",
-      "price_yen": null,
-      "gpu": "GeForce RTX 3060",
-      "gpu_vram_gb": 12,
-      "cpu": null,
-      "ram_gb": null,
-      "storage": null,
-      "rank": null,
-      "updated_at": "2026-11-20",
-      "factcheck": {
-        "http_status": 200,
-        "verdict": null,
-        "checked_at": null,
-        "issues": []
-      },
-      "history": {
-        "first_seen": "2026-12-20T05:16:25.030Z",
-        "last_seen": "2026-12-20T05:16:25.030Z",
-        "prev_price_yen": null,
-        "badge": "new"
+        "badge": null
       }
     },
     {
@@ -209,7 +208,33 @@
       },
       "history": {
         "first_seen": "2026-12-20T05:16:25.030Z",
-        "last_seen": "2026-12-20T05:16:25.030Z",
+        "last_seen": "2026-12-20T12:35:53.994Z",
+        "prev_price_yen": null,
+        "badge": null
+      }
+    },
+    {
+      "id": "6ef884f2ed82",
+      "shop": "じゃんぱら楽天市場店",
+      "title": "【楽天市場】【中古】NVIDIA 【PC抜き取り品】 GeForce RTX 3060 12GB...",
+      "url": "https://item.rakuten.co.jp/janpara/72367846-72/",
+      "price_yen": null,
+      "gpu": "GeForce RTX 3060",
+      "gpu_vram_gb": 12,
+      "cpu": null,
+      "ram_gb": null,
+      "storage": null,
+      "rank": null,
+      "updated_at": "2026-11-11",
+      "factcheck": {
+        "http_status": 200,
+        "verdict": null,
+        "checked_at": null,
+        "issues": []
+      },
+      "history": {
+        "first_seen": "2026-12-20T12:35:53.994Z",
+        "last_seen": "2026-12-20T12:35:53.994Z",
         "prev_price_yen": null,
         "badge": "new"
       }
