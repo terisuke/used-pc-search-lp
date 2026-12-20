@@ -1,34 +1,31 @@
-# ターゲットスペック見直し (2026-12-06)
+# ターゲットスペック見直し (2026-12-20)
 
-- エンジン前提: llama.cpp (--moe-cache-mib / --n-cpu-moe / --ple mmap) + Strata (Qwen MoE expert-streaming & SSD n-gram offload engine) 
-- 変更サマリ: llama.cpp 1.0/v0.7.0でのVRAMエキスパートキャッシュ(--moe-cache-mib)導入およびQwen3.8-Flash-Nextのn-gramテーブルNVMe SSD mmap運用をengine_basisと各プロファイル説明へ反映しました。また最新VRAM実測に基づきall-in-vramの推奨VRAMを20GBから24GBへ引き上げ、16GB時の対象モデルを26B級MoE/14B級denseに整理しました。
+- エンジン前提: llama.cpp (--n-cpu-moe / --moe-cache-mib / --moe-cache-cpu-share) + Strata (Qwen MoE expert-streaming / NVMe mmap)
+- 変更サマリ: llama.cppのMoE GPUキャッシュ(--moe-cache-mib / --moe-cache-cpu-share)とQwen3.8-Flash-NextのN-gram埋め込みNVMe mmap要件をengine_basisおよびmainstream-moeに反映し、出典を最新検索結果へ更新しました。また、35B級MoE(Q4)のフルGPU展開には24GB VRAMが妥当という最新計測に基づき、all-in-vramのpreferred_vram_gbを20から24へ引き上げ、16GB時のtarget_modelsを14B〜20B級dense・26B級MoEへ見直しました。
 
 ## 拡張前提: 16GB→増設
-- 16GB搭載機を安価に確保し、空きスロットに後日64GBへ増設して標準プロファイルへ到達する路線(増設前提・電源/スロット確認要・n-gram用の高速NVMe SSD推奨)。初期状態でも12GB VRAMとMoEオフロードで14B級denseや35B級MoEの一部が動作可能。
-- VRAM: 最小12GB / 推奨12GB・RAM: 最小16GB・CPU: 6コア以上・NVMe SSD 512GB以上(増設・n-gram mmap推奨用可) 
-- 想定モデル: 14B級dense / 26B〜35B級MoE (オフロード) → 増設後に125B級MoE
+- 16GB搭載機を安価に確保し、空きスロットに後日増設して標準プロファイルへ到達する路線(増設前提・電源/スロット確認要)。初期はVRAM12GB+RAM16GBのハイブリッド配置で運用
+- VRAM: 最小12GB / 推奨12GB・RAM: 最小16GB・CPU: 6コア以上・NVMe SSD 512GB以上(増設可・mmap高速読込対応推奨)
+- 想定モデル: 14B級dense / 35B級MoE (Q4・MoEオフロード) → 増設後に125B級MoE
 ## 標準: MoEストリーミング運用
-- Qwen3.8-Flash-Next (125B MoE, アクティブ6B)をStrataやllama.cppのVRAMエキスパートキャッシュ(--moe-cache-mib)で動かす構成。エキスパートを64GB RAMに、約29〜51GBのn-gramテーブルをNVMe SSDにmmap配置するため、RAM容量とNVMe速度が主戦力。
-- VRAM: 最小12GB / 推奨16GB・RAM: 最小64GB・CPU: 8コア以上・NVMe SSD 1TB以上 (n-gramテーブルmmap用) 
-- 想定モデル: Qwen3.8-Flash-Next級 (125B MoE), 35B級MoE
+- Qwen3.8-Flash-Next (125B MoE)等をStrataやllama.cppのGPUエキスパートキャッシュ(--moe-cache-mib)とCPU/RAMオフロードで動かす構成。Coder系(32GB)やQ2_0(48GB)も動くがIQ2_XS〜IQ3_S推奨はRAM 64GB、PLE/N-gram埋め込み用に高速NVMeが必須
+- VRAM: 最小12GB / 推奨16GB・RAM: 最小64GB・CPU: 8コア以上・NVMe SSD 1TB以上(モデル単体70〜111GB+mmap用)
+- 想定モデル: Qwen3.8-Flash-Next級 (125B MoE: IQ2_XS〜IQ3_S / UD-Q4_K_XL), 35B級MoE
 ## 高速: フルGPU展開
-- 中規模MoEやdenseモデルをVRAMに全展開し高token/sで運用する構成。16GB VRAMでは14B級denseや26B級MoE(IQ4_XS)が中心となり、30B〜35B級MoE(Q4)や27B級denseの全展開には24GB VRAMが推奨される。
+- 14B〜20B級denseや26B級MoEを16GB VRAMに全展開、または24GB VRAMで35B級MoE(Q4)を全展開し高token/sで運用する構成
 - VRAM: 最小16GB / 推奨24GB・RAM: 最小32GB・CPU: 6コア以上・NVMe SSD 1TB以上
-- 想定モデル: 14B級dense / 26B級MoE (16GB時), 30B〜35B級MoE・27B級dense (24GB時)
+- 想定モデル: 14B〜20B級dense / 26B級MoE (16GB時), 35B級MoE Q4 / 27B〜32B級dense (24GB時)
 
 ## 検索ターゲット
 - GPU優先: RTX 3060 12GB / RTX 4060 Ti 16GB / RX 7600 XT 16GB (≥12GB, 推奨16GB)
 - RAM階層: 16/32/64GB・価格上限: ¥110,000
 
 ## 根拠
-- [How Much VRAM Do You Need for Local LLMs? 2026 Guide | Llama Builds](https://www.llamabuilds.ai/guides/how-much-vram-do-you-need) (2026-10-26)
-- [How much VRAM do local LLMs need? GPU requirements for 8–32 GB (2026) | CanRun](https://canrunllm.com/guides/vram-requirements) (2026-11-27)
-- [How Much VRAM Do You Need for Local LLMs? (2026) | ModelFit](https://modelfit.io/blog/how-much-vram-for-llms/) (2026-11-28)
-- [How to Run Qwen3.8-Flash-Next Locally](https://aiengineeringfromscratch.com/guides/qwen3-8-flash-next) (2026-11-03)
-- [How to Run Qwen3.8 Flash Next Locally | Atomic Chat](https://atomic.chat/blog/guides/how-to-run-qwen-3-8-flash-next-locally) (2026-12-05)
-- [Strata Local AI: Run Qwen3.8-Flash-Next on a Gaming PC](https://aitokenprice.com/guides/strata-local-ai) (2026-12-06)
-- [GitHub - Niko1221/Strata](https://github.com/Niko1221/Strata) (2026-12-06)
-- [Strata backend (experimental) - LocalAI](https://localai.io/docs/features/strata/) (2026-11-07)
-- [llama.cpp 1.0: MoE Offload Became a Cache Problem, Not a Flag](https://kartalio.com/kartaworld/pulse/llamacpp-1-0-moe-expert-cache-2026) (2026-12-06)
-- [llama.cpp v0.7.0 MoE Cache: What the 2.2x Decode Claim Actually Delivers on Your GPU (2026) ](https://www.runaihome.com/blog/llama-cpp-v0-7-0-moe-cache-gpu-guide-2026/) (2026-12-04)
-- [Run a model bigger than your VRAM with MoE expert offload](https://vramneeded.com/guides/moe-expert-offload/) (2026-11-21)
+- [How Much VRAM Do You Need for Local LLMs? 2026 Guide | Llama Builds](https://www.llamabuilds.ai/guides/how-much-vram-do-you-need) (2026-10-14)
+- [How Much VRAM Do I Need for Local LLMs?](https://llmhardware.io/guides/how-much-vram-do-i-need) (2026-11-22)
+- [How Much VRAM Do You Need for Local LLMs? (2026) | ModelFit](https://modelfit.io/blog/how-much-vram-for-llms/) (2026-10-22)
+- [Qwen3.8-Flash-Next hardware requirements: VRAM, GPU and RAM](https://localrigcheck.com/qwen-3-8-flash-next/) (2026-11-05)
+- [Strata/docs/MODELS.md at main · Niko1221/Strata](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md) (2026)
+- [Pick a model for local inference · Strata](https://www.stratat.com/en/models) (2026)
+- [llama.cpp v0.7.0 release notes · What's New](https://whatsnew.fyi/product/llama-cpp/releases/v0.7.0) (2026-10-15)
+- [llama.cpp b12191 release notes · What's New](https://whatsnew.fyi/product/llama-cpp/releases/b12191) (2026-11-07)
