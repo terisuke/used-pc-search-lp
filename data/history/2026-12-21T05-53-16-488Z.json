@@ -1,0 +1,75 @@
+{
+  "generated_at": "2026-12-21T05:53:16.488Z",
+  "source": "perplexity-search+gemini",
+  "queries": [
+    "中古 デスクトップPC RTX 3060 12GB 搭載 価格",
+    "中古パソコン RTX 3060 12GB 中古 デスクトップ",
+    "中古 デスクトップPC VRAM 12GB以上 グラボ搭載",
+    "中古 デスクトップPC 64GB メモリ グラフィックス搭載",
+    "じゃんぱら 中古 デスクトップPC RTX 3060",
+    "イオシス 中古 デスクトップPC ゲーミング",
+    "ソフマップ 中古 デスクトップPC RTX",
+    "ヤフオク 中古 デスクトップPC RTX 3060 出品"
+  ],
+  "counts": {
+    "found": 7,
+    "live": 7,
+    "kept": 2,
+    "sold_out_excluded": 5,
+    "verified": 0
+  },
+  "items": [
+    {
+      "id": "06d818b173f8",
+      "shop": "pckujira.jp",
+      "title": "ゲーミングpc 生成AIにも強い！ 中古パソコン 中古 デスクトップパソコン Office付き RTX3060 GDDR6 12GB 動画編集 配信 マイクラ フォートナイト Apex 1点もの Windows11 Home Thirdwa",
+      "url": "https://www.pckujira.jp/view/item/000000044727?category_page_id=gaming",
+      "price_yen": 118000,
+      "gpu": "NVIDIA GeForce RTX 3060",
+      "gpu_vram_gb": 12,
+      "cpu": "Ryzen7 3700X",
+      "ram_gb": 16,
+      "storage": "SSD1000GB",
+      "rank": null,
+      "updated_at": "2026-12-18",
+      "factcheck": {
+        "http_status": 200,
+        "verdict": null,
+        "checked_at": null,
+        "issues": []
+      },
+      "history": {
+        "first_seen": "2026-12-20T18:35:20.906Z",
+        "last_seen": "2026-12-21T05:53:16.488Z",
+        "prev_price_yen": 118000,
+        "badge": null
+      }
+    },
+    {
+      "id": "28e321452d08",
+      "shop": "pckujira.jp",
+      "title": "ゲーミングpc RTX3060搭載でゲームの世界が変わる！！ 中古パソコン 中古 デスクトップパソコン Office付き RTX3060 第11世代 動画編集 配信 マイクラ フォートナイト Apex 1点もの Windows11 Home",
+      "url": "https://www.pckujira.jp/view/item/000000043651?category_page_id=gaming",
+      "price_yen": 119999,
+      "gpu": "NVIDIA GeForce RTX 3060",
+      "gpu_vram_gb": 12,
+      "cpu": "Corei5 11400",
+      "ram_gb": 32,
+      "storage": "SSD1000GB",
+      "rank": null,
+      "updated_at": "2026-12-18",
+      "factcheck": {
+        "http_status": 200,
+        "verdict": null,
+        "checked_at": null,
+        "issues": []
+      },
+      "history": {
+        "first_seen": "2026-12-20T18:35:20.906Z",
+        "last_seen": "2026-12-21T05:53:16.488Z",
+        "prev_price_yen": 119999,
+        "badge": null
+      }
+    }
+  ]
+}
