@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:04:39.338Z",
+  "generated_at": "2026-12-26T17:44:16.444Z",
   "source": "perplexity-search+gemini",
   "queries": [
     "中古 デスクトップPC RTX 3060 12GB 搭載 価格",
@@ -12,10 +12,10 @@
     "ヤフオク 中古 デスクトップPC RTX 3060 出品"
   ],
   "counts": {
-    "found": 12,
-    "live": 12,
-    "kept": 7,
-    "sold_out_excluded": 3,
+    "found": 11,
+    "live": 11,
+    "kept": 6,
+    "sold_out_excluded": 4,
     "verified": 0
   },
   "items": [
@@ -29,9 +29,9 @@
       "gpu_vram_gb": 12,
       "cpu": "Core i7 12700 (2.1GHz)",
       "ram_gb": 32,
-      "storage": "SSD 512GB",
+      "storage": "SSD：512GB",
       "rank": "A",
-      "updated_at": "2026-12-24",
+      "updated_at": "2026-12-26",
       "factcheck": {
         "http_status": 200,
         "verdict": null,
@@ -40,7 +40,7 @@
       },
       "history": {
         "first_seen": "2026-12-26T02:24:59.246Z",
-        "last_seen": "2026-12-26T11:04:39.338Z",
+        "last_seen": "2026-12-26T17:44:16.444Z",
         "prev_price_yen": 166980,
         "badge": null
       }
@@ -55,7 +55,7 @@
       "gpu_vram_gb": 12,
       "cpu": "Core i7 12700 (2.1GHz)",
       "ram_gb": 64,
-      "storage": "SSD 2TB",
+      "storage": "SSD：2TB",
       "rank": "A",
       "updated_at": "2026-12-26",
       "factcheck": {
@@ -66,24 +66,24 @@
       },
       "history": {
         "first_seen": "2026-12-25T06:24:10.951Z",
-        "last_seen": "2026-12-26T11:04:39.338Z",
+        "last_seen": "2026-12-26T17:44:16.444Z",
         "prev_price_yen": 199980,
         "badge": null
       }
     },
     {
-      "id": "0b604bca8453",
-      "shop": "pckujira.jp",
-      "title": "ゲーミングpc 流行りの生成AIも得意なゲーミングPC！ 中古パソコン 中古 デスクトップパソコン Office付き RTX3060 GDDR6 12GB 動画編集 配信 マイクラ フォートナイト Apex 1点もの Windows11 H",
-      "url": "https://www.pckujira.jp/view/item/000000044497?category_page_id=gaming",
+      "id": "2fcb3472d7ab",
+      "shop": "paypayfleamarket.yahoo.co.jp",
+      "title": "RTX3060(12GB) i5-12400F Nvme512GB ゲーミングPC",
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z679123286",
       "price_yen": null,
-      "gpu": "RTX3060",
+      "gpu": "RTX 3060",
       "gpu_vram_gb": 12,
-      "cpu": "Ryzen5",
-      "ram_gb": 16,
-      "storage": null,
+      "cpu": "i5-12400F",
+      "ram_gb": null,
+      "storage": "Nvme512GB",
       "rank": null,
-      "updated_at": "2026-12-22",
+      "updated_at": "2026-12-16",
       "factcheck": {
         "http_status": 200,
         "verdict": null,
@@ -91,36 +91,10 @@
         "issues": []
       },
       "history": {
-        "first_seen": "2026-12-25T21:22:21.187Z",
-        "last_seen": "2026-12-26T11:04:39.338Z",
+        "first_seen": "2026-12-26T17:44:16.444Z",
+        "last_seen": "2026-12-26T17:44:16.444Z",
         "prev_price_yen": null,
-        "badge": null
-      }
-    },
-    {
-      "id": "bf2da29cc291",
-      "shop": "pckujira.jp",
-      "title": "ゲーミングpc 最強クラス！ほとんどのゲームが快適！ 中古パソコン 中古 デスクトップパソコン Office付き RTX3060 第12世代 動画編集 配信 マイクラ フォートナイト Apex 1点もの Windows11 Home TSU",
-      "url": "https://www.pckujira.jp/view/item/000000043835?category_page_id=gaming",
-      "price_yen": null,
-      "gpu": "RTX3060",
-      "gpu_vram_gb": null,
-      "cpu": "第12世代 Core i7",
-      "ram_gb": 32,
-      "storage": null,
-      "rank": null,
-      "updated_at": "2026-12-25",
-      "factcheck": {
-        "http_status": 200,
-        "verdict": null,
-        "checked_at": null,
-        "issues": []
-      },
-      "history": {
-        "first_seen": "2026-12-24T23:03:58.997Z",
-        "last_seen": "2026-12-26T11:04:39.338Z",
-        "prev_price_yen": null,
-        "badge": null
+        "badge": "new"
       }
     },
     {
@@ -131,7 +105,7 @@
       "price_yen": null,
       "gpu": "RTX3060",
       "gpu_vram_gb": null,
-      "cpu": "第11世代 Core i5",
+      "cpu": "Core i5 (第11世代)",
       "ram_gb": 32,
       "storage": null,
       "rank": null,
@@ -144,8 +118,8 @@
       },
       "history": {
         "first_seen": "2026-12-24T23:03:58.997Z",
-        "last_seen": "2026-12-26T11:04:39.338Z",
-        "prev_price_yen": 119999,
+        "last_seen": "2026-12-26T17:44:16.444Z",
+        "prev_price_yen": null,
         "badge": null
       }
     },
@@ -157,7 +131,7 @@
       "price_yen": 154000,
       "gpu": "RTX3060",
       "gpu_vram_gb": null,
-      "cpu": "第12世代 Core i7",
+      "cpu": "Core i7 (第12世代)",
       "ram_gb": 32,
       "storage": null,
       "rank": null,
@@ -170,9 +144,9 @@
       },
       "history": {
         "first_seen": "2026-12-26T11:04:39.338Z",
-        "last_seen": "2026-12-26T11:04:39.338Z",
-        "prev_price_yen": null,
-        "badge": "new"
+        "last_seen": "2026-12-26T17:44:16.444Z",
+        "prev_price_yen": 154000,
+        "badge": null
       }
     },
     {
@@ -196,7 +170,7 @@
       },
       "history": {
         "first_seen": "2026-12-25T21:22:21.187Z",
-        "last_seen": "2026-12-26T11:04:39.338Z",
+        "last_seen": "2026-12-26T17:44:16.444Z",
         "prev_price_yen": null,
         "badge": null
       }
