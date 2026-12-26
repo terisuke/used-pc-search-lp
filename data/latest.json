@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:44:16.444Z",
+  "generated_at": "2026-12-26T22:01:16.104Z",
   "source": "perplexity-search+gemini",
   "queries": [
     "中古 デスクトップPC RTX 3060 12GB 搭載 価格",
@@ -15,10 +15,36 @@
     "found": 11,
     "live": 11,
     "kept": 6,
-    "sold_out_excluded": 4,
+    "sold_out_excluded": 5,
     "verified": 0
   },
   "items": [
+    {
+      "id": "43d4f22a5147",
+      "shop": "pckujira.jp",
+      "title": "ゲーミングpc 最強クラス！ほとんどのゲームが快適！ 中古パソコン 中古 デスクトップパソコン Office付き RTX3060 第12世代 動画編集 配信 マイクラ フォートナイト Apex 1点もの Windows11 Home mou",
+      "url": "https://www.pckujira.jp/view/item/000000042137",
+      "price_yen": 154000,
+      "gpu": "NVIDIA GeForce RTX 3060",
+      "gpu_vram_gb": 12,
+      "cpu": "Intel Corei7 12700 2.1 GHz",
+      "ram_gb": 32,
+      "storage": "1000 GB SSD NVMe / 1000 GB HDD SATA",
+      "rank": null,
+      "updated_at": "2026-12-25",
+      "factcheck": {
+        "http_status": 200,
+        "verdict": null,
+        "checked_at": null,
+        "issues": []
+      },
+      "history": {
+        "first_seen": "2026-12-26T11:04:39.338Z",
+        "last_seen": "2026-12-26T22:01:16.104Z",
+        "prev_price_yen": 154000,
+        "badge": null
+      }
+    },
     {
       "id": "fc49b98c5efd",
       "shop": "ソフマップ",
@@ -40,7 +66,7 @@
       },
       "history": {
         "first_seen": "2026-12-26T02:24:59.246Z",
-        "last_seen": "2026-12-26T17:44:16.444Z",
+        "last_seen": "2026-12-26T22:01:16.104Z",
         "prev_price_yen": 166980,
         "badge": null
       }
@@ -66,7 +92,7 @@
       },
       "history": {
         "first_seen": "2026-12-25T06:24:10.951Z",
-        "last_seen": "2026-12-26T17:44:16.444Z",
+        "last_seen": "2026-12-26T22:01:16.104Z",
         "prev_price_yen": 199980,
         "badge": null
       }
@@ -92,20 +118,20 @@
       },
       "history": {
         "first_seen": "2026-12-26T17:44:16.444Z",
-        "last_seen": "2026-12-26T17:44:16.444Z",
+        "last_seen": "2026-12-26T22:01:16.104Z",
         "prev_price_yen": null,
-        "badge": "new"
+        "badge": null
       }
     },
     {
       "id": "28e321452d08",
-      "shop": "pckujira.jp",
+      "shop": "くじらや",
       "title": "ゲーミングpc RTX3060搭載でゲームの世界が変わる！！ 中古パソコン 中古 デスクトップパソコン Office付き RTX3060 第11世代 動画編集 配信 マイクラ フォートナイト Apex 1点もの Windows11 Home",
       "url": "https://www.pckujira.jp/view/item/000000043651?category_page_id=gaming",
-      "price_yen": null,
+      "price_yen": 119999,
       "gpu": "RTX3060",
       "gpu_vram_gb": null,
-      "cpu": "Core i5 (第11世代)",
+      "cpu": "第11世代 Core i5",
       "ram_gb": 32,
       "storage": null,
       "rank": null,
@@ -118,34 +144,8 @@
       },
       "history": {
         "first_seen": "2026-12-24T23:03:58.997Z",
-        "last_seen": "2026-12-26T17:44:16.444Z",
+        "last_seen": "2026-12-26T22:01:16.104Z",
         "prev_price_yen": null,
-        "badge": null
-      }
-    },
-    {
-      "id": "43d4f22a5147",
-      "shop": "pckujira.jp",
-      "title": "ゲーミングpc 最強クラス！ほとんどのゲームが快適！ 中古パソコン 中古 デスクトップパソコン Office付き RTX3060 第12世代 動画編集 配信 マイクラ フォートナイト Apex 1点もの Windows11 Home mou",
-      "url": "https://www.pckujira.jp/view/item/000000042137",
-      "price_yen": 154000,
-      "gpu": "RTX3060",
-      "gpu_vram_gb": null,
-      "cpu": "Core i7 (第12世代)",
-      "ram_gb": 32,
-      "storage": null,
-      "rank": null,
-      "updated_at": "2026-12-25",
-      "factcheck": {
-        "http_status": 200,
-        "verdict": null,
-        "checked_at": null,
-        "issues": []
-      },
-      "history": {
-        "first_seen": "2026-12-26T11:04:39.338Z",
-        "last_seen": "2026-12-26T17:44:16.444Z",
-        "prev_price_yen": 154000,
         "badge": null
       }
     },
@@ -157,7 +157,7 @@
       "price_yen": null,
       "gpu": "NVIDIA GeForce RTX 3060",
       "gpu_vram_gb": 12,
-      "cpu": "AMD Ryzen5 5600X",
+      "cpu": "AMD Ryzen5 5600X 3.7 GHz",
       "ram_gb": 16,
       "storage": "512 GB SSD NVMe",
       "rank": null,
@@ -170,7 +170,7 @@
       },
       "history": {
         "first_seen": "2026-12-25T21:22:21.187Z",
-        "last_seen": "2026-12-26T17:44:16.444Z",
+        "last_seen": "2026-12-26T22:01:16.104Z",
         "prev_price_yen": null,
         "badge": null
       }
