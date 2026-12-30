@@ -1,0 +1,180 @@
+{
+  "generated_at": "2026-12-30T19:42:14.683Z",
+  "source": "perplexity-search+gemini",
+  "queries": [
+    "中古 デスクトップPC RTX 3060 12GB 搭載 価格",
+    "中古パソコン RTX 3060 12GB 中古 デスクトップ",
+    "中古 デスクトップPC VRAM 12GB以上 グラボ搭載",
+    "中古 デスクトップPC 64GB メモリ グラフィックス搭載",
+    "じゃんぱら 中古 デスクトップPC RTX 3060",
+    "イオシス 中古 デスクトップPC ゲーミング",
+    "ソフマップ 中古 デスクトップPC RTX",
+    "ヤフオク 中古 デスクトップPC RTX 3060 出品"
+  ],
+  "counts": {
+    "found": 11,
+    "live": 11,
+    "kept": 6,
+    "sold_out_excluded": 5,
+    "verified": 1
+  },
+  "items": [
+    {
+      "id": "b0a03d51eefb",
+      "shop": "Yahoo!フリマ（旧PayPayフリマ）",
+      "title": "MSI ゲーミングデスクトップPC RTX3060 12GB i7-9700KF メモリ32GB SSD1TB RGB搭載",
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z757314256",
+      "price_yen": 106700,
+      "gpu": "GeForce RTX 3060",
+      "gpu_vram_gb": 12,
+      "cpu": "i7-9700KF",
+      "ram_gb": 32,
+      "storage": "SSD 500GB × 2（合計1TB）",
+      "rank": null,
+      "updated_at": "2026-12-30",
+      "factcheck": {
+        "http_status": 200,
+        "verdict": "verified",
+        "checked_at": "2026-12-30T12:00:00.588Z",
+        "issues": [],
+        "page_price_yen": 106700
+      },
+      "history": {
+        "first_seen": "2026-12-29T12:46:26.338Z",
+        "last_seen": "2026-12-30T19:42:14.683Z",
+        "prev_price_yen": 106700,
+        "badge": null
+      }
+    },
+    {
+      "id": "fc49b98c5efd",
+      "shop": "ソフマップ",
+      "title": "サードウェーブ 〔中古品〕 raytrek XV ［Core-i7-12700 (2.1GHz)／32GB／SSD512GB／GeForce RTX 3060(12GB)／Windows11 Pro MAR］",
+      "url": "https://www.sofmap.com/product_detail.aspx?sku=415515664",
+      "price_yen": 166980,
+      "gpu": "GeForce RTX 3060",
+      "gpu_vram_gb": 12,
+      "cpu": "Core i7 12700 (2.1GHz) ",
+      "ram_gb": 32,
+      "storage": "SSD：512GB",
+      "rank": "A",
+      "updated_at": "2026-12-28",
+      "factcheck": {
+        "http_status": null,
+        "verdict": null,
+        "checked_at": null,
+        "issues": []
+      },
+      "history": {
+        "first_seen": "2026-12-29T03:02:46.934Z",
+        "last_seen": "2026-12-30T19:42:14.683Z",
+        "prev_price_yen": 166980,
+        "badge": null
+      }
+    },
+    {
+      "id": "6f0d1d58b7d1",
+      "shop": "pckujira.jp",
+      "title": "ゲーミングpc 最強クラス！ほとんどのゲームが快適！ 中古パソコン 中古 デスクトップパソコン Office付き RTX3060 第12世代 動画編集 配信 マイクラ フォートナイト Apex 1点もの Windows11 Home mou",
+      "url": "https://pckujira.jp/view/item/000000042137?category_page_id=all_items",
+      "price_yen": 154000,
+      "gpu": "RTX3060",
+      "gpu_vram_gb": null,
+      "cpu": "第12世代 Core i7",
+      "ram_gb": 32,
+      "storage": null,
+      "rank": null,
+      "updated_at": "2026-12-29",
+      "factcheck": {
+        "http_status": 200,
+        "verdict": null,
+        "checked_at": null,
+        "issues": []
+      },
+      "history": {
+        "first_seen": "2026-12-30T11:58:55.054Z",
+        "last_seen": "2026-12-30T19:42:14.683Z",
+        "prev_price_yen": 154000,
+        "badge": null
+      }
+    },
+    {
+      "id": "a801837c7789",
+      "shop": "pckujira.jp",
+      "title": "ゲーミングpc RTX3060搭載でゲームの世界が変わる！！ 中古パソコン 中古 デスクトップパソコン Office付き RTX3060 第11世代 動画編集 配信 マイクラ フォートナイト Apex 1点もの Windows11 Home",
+      "url": "https://www.pckujira.jp/view/item/000000043651",
+      "price_yen": 119999,
+      "gpu": "RTX3060",
+      "gpu_vram_gb": null,
+      "cpu": "第11世代 Core i5",
+      "ram_gb": 32,
+      "storage": null,
+      "rank": null,
+      "updated_at": "2026-12-26",
+      "factcheck": {
+        "http_status": 200,
+        "verdict": null,
+        "checked_at": null,
+        "issues": []
+      },
+      "history": {
+        "first_seen": "2026-12-30T19:42:14.683Z",
+        "last_seen": "2026-12-30T19:42:14.683Z",
+        "prev_price_yen": null,
+        "badge": "new"
+      }
+    },
+    {
+      "id": "392b10952432",
+      "shop": "pckujira.jp",
+      "title": "ゲーミングpc 生成AIにも強い！ 中古パソコン 中古 デスクトップパソコン Office付き RTX3060 GDDR6 12GB 動画編集 配信 マイクラ フォートナイト Apex 1点もの Windows11 Home Thirdwa",
+      "url": "https://www.pckujira.jp/view/item/000000044727",
+      "price_yen": null,
+      "gpu": "RTX3060",
+      "gpu_vram_gb": 12,
+      "cpu": "Ryzen7",
+      "ram_gb": 16,
+      "storage": null,
+      "rank": null,
+      "updated_at": "2026-12-25",
+      "factcheck": {
+        "http_status": 200,
+        "verdict": null,
+        "checked_at": null,
+        "issues": []
+      },
+      "history": {
+        "first_seen": "2026-12-30T11:58:55.054Z",
+        "last_seen": "2026-12-30T19:42:14.683Z",
+        "prev_price_yen": null,
+        "badge": null
+      }
+    },
+    {
+      "id": "09b18162ed1d",
+      "shop": "pckujira.jp",
+      "title": "ゲーミングpc ゲーマー必見！RTX3060でワンランク上のプレイ！！ 中古パソコン 中古 デスクトップパソコン Office付き RTX3060 第11世代 動画編集 配信 マイクラ フォートナイト Apex 1点もの Windows11",
+      "url": "https://www.pckujira.jp/view/item/000000046621",
+      "price_yen": 119999,
+      "gpu": "RTX3060",
+      "gpu_vram_gb": null,
+      "cpu": "第11世代 Core i7",
+      "ram_gb": 16,
+      "storage": null,
+      "rank": null,
+      "updated_at": "2026-12-29",
+      "factcheck": {
+        "http_status": 200,
+        "verdict": null,
+        "checked_at": null,
+        "issues": []
+      },
+      "history": {
+        "first_seen": "2026-12-29T12:46:26.338Z",
+        "last_seen": "2026-12-30T19:42:14.683Z",
+        "prev_price_yen": 119999,
+        "badge": null
+      }
+    }
+  ]
+}
