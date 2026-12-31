@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:42:14.683Z",
+  "generated_at": "2026-12-31T01:07:37.668Z",
   "source": "perplexity-search+gemini",
   "queries": [
     "中古 デスクトップPC RTX 3060 12GB 搭載 価格",
@@ -12,16 +12,16 @@
     "ヤフオク 中古 デスクトップPC RTX 3060 出品"
   ],
   "counts": {
-    "found": 11,
-    "live": 11,
-    "kept": 6,
-    "sold_out_excluded": 5,
+    "found": 12,
+    "live": 12,
+    "kept": 8,
+    "sold_out_excluded": 4,
     "verified": 1
   },
   "items": [
     {
       "id": "b0a03d51eefb",
-      "shop": "Yahoo!フリマ（旧PayPayフリマ）",
+      "shop": "Yahoo!フリマ",
       "title": "MSI ゲーミングデスクトップPC RTX3060 12GB i7-9700KF メモリ32GB SSD1TB RGB搭載",
       "url": "https://paypayfleamarket.yahoo.co.jp/item/z757314256",
       "price_yen": 106700,
@@ -41,7 +41,7 @@
       },
       "history": {
         "first_seen": "2026-12-29T12:46:26.338Z",
-        "last_seen": "2026-12-30T19:42:14.683Z",
+        "last_seen": "2026-12-31T01:07:37.668Z",
         "prev_price_yen": 106700,
         "badge": null
       }
@@ -54,9 +54,9 @@
       "price_yen": 166980,
       "gpu": "GeForce RTX 3060",
       "gpu_vram_gb": 12,
-      "cpu": "Core i7 12700 (2.1GHz) ",
+      "cpu": "Core i7 12700",
       "ram_gb": 32,
-      "storage": "SSD：512GB",
+      "storage": "SSD 512GB",
       "rank": "A",
       "updated_at": "2026-12-28",
       "factcheck": {
@@ -67,7 +67,7 @@
       },
       "history": {
         "first_seen": "2026-12-29T03:02:46.934Z",
-        "last_seen": "2026-12-30T19:42:14.683Z",
+        "last_seen": "2026-12-31T01:07:37.668Z",
         "prev_price_yen": 166980,
         "badge": null
       }
@@ -93,7 +93,7 @@
       },
       "history": {
         "first_seen": "2026-12-30T11:58:55.054Z",
-        "last_seen": "2026-12-30T19:42:14.683Z",
+        "last_seen": "2026-12-31T01:07:37.668Z",
         "prev_price_yen": 154000,
         "badge": null
       }
@@ -106,7 +106,7 @@
       "price_yen": 119999,
       "gpu": "RTX3060",
       "gpu_vram_gb": null,
-      "cpu": "第11世代 Core i5",
+      "cpu": "Core i5 (第11世代)",
       "ram_gb": 32,
       "storage": null,
       "rank": null,
@@ -119,22 +119,52 @@
       },
       "history": {
         "first_seen": "2026-12-30T19:42:14.683Z",
-        "last_seen": "2026-12-30T19:42:14.683Z",
+        "last_seen": "2026-12-31T01:07:37.668Z",
+        "prev_price_yen": 119999,
+        "badge": null
+      }
+    },
+    {
+      "id": "672bbfd23675",
+      "shop": "pckujira.jp",
+      "title": "ゲーミングpc 当店最強クラス第13世代！ 中古パソコン 中古 デスクトップパソコン Office付き RTX3060 第13世代 動画編集 配信 マイクラ フォートナイト Apex 1点もの Windows11 Home iiyama L",
+      "url": "https://www.pckujira.jp/view/item/000000046513?category_page_id=pc-diagnosis",
+      "price_yen": 158000,
+      "gpu": "NVIDIA GeForce RTX 3060",
+      "gpu_vram_gb": 12,
+      "cpu": "Intel Corei7 13700",
+      "ram_gb": 16,
+      "storage": "1000 GB SSD",
+      "rank": null,
+      "updated_at": "2026-12-26",
+      "factcheck": {
+        "http_status": 200,
+        "verdict": "partial",
+        "checked_at": "2026-12-31T01:08:47.305Z",
+        "issues": [
+          "候補の価格が未取得(null)のため価格の一致を確認できない(ページ価格は158,000円)"
+        ],
+        "page_price_yen": 158000,
+        "price_filled_from_page": true
+      },
+      "history": {
+        "first_seen": "2026-12-31T01:07:37.668Z",
+        "last_seen": "2026-12-31T01:07:37.668Z",
         "prev_price_yen": null,
         "badge": "new"
       }
     },
     {
-      "id": "392b10952432",
+      "id": "43d4f22a5147",
       "shop": "pckujira.jp",
-      "title": "ゲーミングpc 生成AIにも強い！ 中古パソコン 中古 デスクトップパソコン Office付き RTX3060 GDDR6 12GB 動画編集 配信 マイクラ フォートナイト Apex 1点もの Windows11 Home Thirdwa",
-      "url": "https://www.pckujira.jp/view/item/000000044727",
+      "title": "ゲーミングpc 最強クラス！ほとんどのゲームが快適！ 中古パソコン 中古 デスクトップパソコン Office付き RTX3060 第12世代 動画編集 配信 マイクラ フォートナイト Apex 1点もの Windows11 Home mou",
+      "url": "https://www.pckujira.jp/view/item/000000042137",
       "price_yen": null,
-      "gpu": "RTX3060",
+      "gpu": "NVIDIA GeForce RTX 3060",
       "gpu_vram_gb": 12,
-      "cpu": "Ryzen7",
-      "ram_gb": 16,
-      "storage": null,
+      "cpu": "Intel Corei7 12700 2.1 GHz",
+      "ram_gb": 32,
+      "storage": "1000 GB SSD NVMe / 1000 GB HDD SATA",
       "rank": null,
       "updated_at": "2026-12-25",
       "factcheck": {
@@ -144,10 +174,36 @@
         "issues": []
       },
       "history": {
-        "first_seen": "2026-12-30T11:58:55.054Z",
-        "last_seen": "2026-12-30T19:42:14.683Z",
+        "first_seen": "2026-12-31T01:07:37.668Z",
+        "last_seen": "2026-12-31T01:07:37.668Z",
         "prev_price_yen": null,
-        "badge": null
+        "badge": "new"
+      }
+    },
+    {
+      "id": "a86a733a1b1f",
+      "shop": "auctions.yahoo.co.jp",
+      "title": "BTO PC ASRock H570 Steel Legend ゲーミングデスクトップPC Core i7-11700F 16GB SSD 1TB SSD 500GB WIN11 RTX 3060 中古 T11917006",
+      "url": "https://auctions.yahoo.co.jp/jp/auction/u1255844434",
+      "price_yen": null,
+      "gpu": "NVIDIA GeForce RTX 3060",
+      "gpu_vram_gb": 12,
+      "cpu": "11th Gen Intel Core i7-11700F @ 2.50GHz",
+      "ram_gb": 16,
+      "storage": "SSD 1.0TB(WDS100T3X0C-00SJG0) SSD 500GB(WDS500G1XHE-00AFY0))",
+      "rank": "C",
+      "updated_at": "2026-12-26",
+      "factcheck": {
+        "http_status": 200,
+        "verdict": null,
+        "checked_at": null,
+        "issues": []
+      },
+      "history": {
+        "first_seen": "2026-12-31T01:07:37.668Z",
+        "last_seen": "2026-12-31T01:07:37.668Z",
+        "prev_price_yen": null,
+        "badge": "new"
       }
     },
     {
@@ -171,7 +227,7 @@
       },
       "history": {
         "first_seen": "2026-12-29T12:46:26.338Z",
-        "last_seen": "2026-12-30T19:42:14.683Z",
+        "last_seen": "2026-12-31T01:07:37.668Z",
         "prev_price_yen": 119999,
         "badge": null
       }
